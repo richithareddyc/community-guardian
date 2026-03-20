@@ -15,7 +15,7 @@
 
 ```bash
 # 1. Clone the repo
-git clone <your-repo-url>
+git clone https://github.com/richithareddyc/community-guardian
 cd community-guardian
 
 # 2. Configure environment
@@ -87,6 +87,3 @@ Copilot suggested using a third-party library (`compromise`) for NLP-based keywo
 
 See [DESIGN.md](./DESIGN.md) for full architecture, tradeoffs, and responsible AI considerations.
 
-## Video
-
-[Link to YouTube/Vimeo demo — add before submission]
