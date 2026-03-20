@@ -1,0 +1,202 @@
+[
+  {
+    "id": "a001",
+    "title": "Phishing emails targeting local bank customers",
+    "description": "Multiple residents reported receiving emails claiming to be from City Credit Union asking them to verify account credentials via a suspicious link.",
+    "type": "digital",
+    "severity": "high",
+    "location": "Citywide",
+    "date": "2026-03-18",
+    "status": "open"
+  },
+  {
+    "id": "a002",
+    "title": "Gas leak near Oak Street park",
+    "description": "A strong smell of gas reported near the playground at Oak Street park. Fire department has been notified. Residents advised to stay away.",
+    "type": "physical",
+    "severity": "high",
+    "location": "Oak Street",
+    "date": "2026-03-18",
+    "status": "open"
+  },
+  {
+    "id": "a003",
+    "title": "Fake IRS robocall campaign",
+    "description": "Residents are receiving automated calls claiming they owe unpaid taxes and will be arrested unless they pay via gift cards. This is a known scam.",
+    "type": "scam",
+    "severity": "medium",
+    "location": "Citywide",
+    "date": "2026-03-17",
+    "status": "open"
+  },
+  {
+    "id": "a004",
+    "title": "Suspicious ransomware warning on library computers",
+    "description": "Three computers at the downtown public library displayed ransomware-style lock screens. IT has been notified and the machines are offline.",
+    "type": "digital",
+    "severity": "high",
+    "location": "Downtown Library",
+    "date": "2026-03-17",
+    "status": "open"
+  },
+  {
+    "id": "a005",
+    "title": "Vehicle break-ins on Maple Avenue",
+    "description": "At least four car break-ins were reported overnight on Maple Avenue. Residents should remove valuables from vehicles and lock doors.",
+    "type": "physical",
+    "severity": "medium",
+    "location": "Maple Avenue",
+    "date": "2026-03-17",
+    "status": "open"
+  },
+  {
+    "id": "a006",
+    "title": "WiFi network spoofing at community center",
+    "description": "An unauthorized WiFi hotspot named 'CommunityCenter_Free' is broadcasting inside the community center. Do not connect — it may intercept your data.",
+    "type": "digital",
+    "severity": "medium",
+    "location": "Community Center",
+    "date": "2026-03-16",
+    "status": "open"
+  },
+  {
+    "id": "a007",
+    "title": "Lottery prize scam targeting elderly residents",
+    "description": "Seniors in the Riverside district are being called and told they won a cash prize, but must pay a 'processing fee' upfront. Do not pay.",
+    "type": "scam",
+    "severity": "high",
+    "location": "Riverside District",
+    "date": "2026-03-16",
+    "status": "open"
+  },
+  {
+    "id": "a008",
+    "title": "Flooded underpass on Route 12",
+    "description": "The underpass on Route 12 near the bus depot is flooded after last night's rain. Drivers should take alternate routes until water recedes.",
+    "type": "physical",
+    "severity": "medium",
+    "location": "Route 12 underpass",
+    "date": "2026-03-16",
+    "status": "resolved"
+  },
+  {
+    "id": "a009",
+    "title": "Suspicious person approaching children near school",
+    "description": "Parents reported an unknown adult in a dark jacket repeatedly approaching children near Jefferson Elementary dismissal. School security has been alerted.",
+    "type": "physical",
+    "severity": "high",
+    "location": "Jefferson Elementary",
+    "date": "2026-03-15",
+    "status": "resolved"
+  },
+  {
+    "id": "a010",
+    "title": "Password reset email impersonating city services",
+    "description": "Residents received emails titled 'Urgent: Your city portal access will expire' with links to a fake login page. Do not enter credentials.",
+    "type": "digital",
+    "severity": "medium",
+    "location": "Citywide",
+    "date": "2026-03-15",
+    "status": "open"
+  },
+  {
+    "id": "a011",
+    "title": "Broken traffic light at Main and 5th",
+    "description": "The traffic signal at the Main Street and 5th Avenue intersection is dark. Treat it as a four-way stop. Road crew has been notified.",
+    "type": "physical",
+    "severity": "low",
+    "location": "Main St & 5th Ave",
+    "date": "2026-03-15",
+    "status": "resolved"
+  },
+  {
+    "id": "a012",
+    "title": "Data breach at local grocery chain",
+    "description": "FreshMart has confirmed a point-of-sale breach affecting customers who shopped between March 1-10. Check your bank statements and consider freezing your credit.",
+    "type": "digital",
+    "severity": "high",
+    "location": "All FreshMart locations",
+    "date": "2026-03-14",
+    "status": "open"
+  },
+  {
+    "id": "a013",
+    "title": "Fake charity collecting donations door-to-door",
+    "description": "Individuals claiming to collect for 'City Flood Relief Fund' are going door-to-door. No such fund exists. Report to non-emergency police line.",
+    "type": "scam",
+    "severity": "medium",
+    "location": "Northside neighborhood",
+    "date": "2026-03-14",
+    "status": "open"
+  },
+  {
+    "id": "a014",
+    "title": "Power outage in Westfield area",
+    "description": "Approximately 200 homes in Westfield are without power following a transformer failure. Utility company estimates 4-hour restoration window.",
+    "type": "physical",
+    "severity": "medium",
+    "location": "Westfield",
+    "date": "2026-03-14",
+    "status": "resolved"
+  },
+  {
+    "id": "a015",
+    "title": "Malicious QR code stickers on parking meters",
+    "description": "Fraudulent QR code stickers have been placed over legitimate codes on downtown parking meters. Scanning them redirects to a payment skimmer site.",
+    "type": "digital",
+    "severity": "high",
+    "location": "Downtown parking district",
+    "date": "2026-03-13",
+    "status": "open"
+  },
+  {
+    "id": "a016",
+    "title": "Graffiti and vandalism at Riverside park",
+    "description": "Overnight vandalism was reported at Riverside park facilities. Parks department is cleaning up. No safety risk but residents should report any suspicious activity.",
+    "type": "physical",
+    "severity": "low",
+    "location": "Riverside Park",
+    "date": "2026-03-13",
+    "status": "resolved"
+  },
+  {
+    "id": "a017",
+    "title": "Tech support scam targeting seniors via popup",
+    "description": "Reports of fake Microsoft support popup windows that lock the browser and display a number to call. Do not call the number. Force-close your browser.",
+    "type": "scam",
+    "severity": "medium",
+    "location": "Citywide",
+    "date": "2026-03-13",
+    "status": "open"
+  },
+  {
+    "id": "a018",
+    "title": "Construction debris on Birch Lane sidewalk",
+    "description": "Building materials and construction waste are blocking the pedestrian walkway on Birch Lane between 3rd and 4th. Pedestrians should use the road temporarily.",
+    "type": "physical",
+    "severity": "low",
+    "location": "Birch Lane",
+    "date": "2026-03-12",
+    "status": "resolved"
+  },
+  {
+    "id": "a019",
+    "title": "Fake package delivery text message campaign",
+    "description": "Residents received SMS messages claiming a package delivery failed and requesting credit card information via a link. This is smishing — do not click.",
+    "type": "scam",
+    "severity": "medium",
+    "location": "Citywide",
+    "date": "2026-03-12",
+    "status": "open"
+  },
+  {
+    "id": "a020",
+    "title": "Unauthorized drone activity over school grounds",
+    "description": "An unregistered drone was spotted flying low over Washington High School during dismissal. FAA regulations prohibit this. School security documented the incident.",
+    "type": "other",
+    "severity": "low",
+    "location": "Washington High School",
+    "date": "2026-03-12",
+    "status": "open"
+  }
+]
